@@ -400,7 +400,21 @@ button:focus-visible {
   margin: 0; padding-bottom: 12px; border-bottom: 1px solid var(--ink);
 }
 .reclist ol { list-style: none; margin: 0; padding: 0; }
-.reclist li { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+.reclist li {
+  display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; gap: 14px; align-items: start;
+  padding: 16px 0; border-bottom: 1px solid var(--rule);
+}
+.badge {
+  width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center;
+  font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: -0.02em;
+  background: #e3e7fb; color: var(--blue);
+}
+.reclist--strat .badge { background: #f4e8da; color: #8a4b12; }
+.reclist__name { font-weight: 600; font-size: 17px; line-height: 1.3; color: var(--ink); }
+.reclist__sub { color: var(--muted); font-size: 15px; margin-top: 3px; }
+.reclist--build .reclist__sub b { color: var(--blue); font-weight: 600; }
+.reclist--strat .reclist__sub b { color: #8a4b12; font-weight: 600; }
+.reclist__date { color: var(--muted); white-space: nowrap; padding-top: 3px; }
 .reclist p { margin: 0; }
 .reclist__top { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
 .reclist__top b { font-weight: 600; }
