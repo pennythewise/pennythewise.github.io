@@ -401,7 +401,7 @@ button:focus-visible {
 }
 .reclist ol { list-style: none; margin: 0; padding: 0; }
 .reclist li {
-  display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; gap: 14px; align-items: start;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px; align-items: start;
   padding: 16px 0; border-bottom: 1px solid var(--rule);
 }
 .badge {
