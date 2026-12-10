@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kan Penny — AI & Strategy</title>
+  <meta name="claude:search" content="A personal portfolio website for a data science student who works across AI engineering and business strategy. Visitors read a short intro, a two-track summary, a competition record, AI project cards with dark verification receipts, strategy case cards with event photos, skills, experience, education and contact details. Pale grey-green paper with graphite type and ballpoint-blue accents, like an editorial designer portfolio or resume site.">
+  <meta name="description" content="Kan Penny, Data Science student at Universiti Malaya. I build AI agents with guardrails and verification, and compete in strategy and investment cases.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="nav__brand" href="#home">Kan Penny<span>.</span></a>
+      <nav aria-label="Sections">
+        <ul class="nav__links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">AI work</a></li>
+          <li><a href="#strategy">Strategy</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="nav__status mono"><span class="dot" aria-hidden="true"></span>Open to internships from Jun 2027</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Home -->
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="hero__top">
+          <h1 class="hero__name">Kan<br>Penny<span class="stop">.</span></h1>
+          <p class="hero__lede">I build AI agents that have to <strong>prove themselves before they ship</strong>, and I make the business case for them: the market, the regulation and the numbers.</p>
+        </div>
+
+        <div class="hero__body">
+          <figure class="portrait" id="portrait">
+            <img src="assets/profile.jpg" alt="Portrait of Kan Penny" width="414" height="518"
+                 onerror="this.remove(); document.getElementById('portrait').classList.add('is-empty');">
+            <div class="portrait__fallback" aria-hidden="true"><div>KP</div></div>
+            <figcaption class="mono">Kuala Lumpur, MY</figcaption>
+          </figure>
+
+          <div>
+            <dl class="facts">
+              <div><dt class="mono">Studying</dt><dd>B.Sc. Computer Science (Data Science), Universiti Malaya · CGPA 3.92</dd></div>
+              <div><dt class="mono">Last role</dt><dd>IT Intern, Etiqa Insurance & Takaful (Maybank Group)</dd></div>
+              <div class="facts__wide"><dt class="mono">How I work</dt><dd>Strategy before build. I map the market, the regulation and the user first, then ship AI that holds up under audit.</dd></div>
+            </dl>
+            <div class="hero__actions">
+              <a class="btn btn--solid" href="#projects">See AI work ↓</a>
+              <a class="btn btn--ghost" href="#strategy">See strategy work</a>
+              <a class="btn btn--ghost" href="mailto:kanpenny9@gmail.com">Email me</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="section__label mono">About me</p>
+          <h2 class="section__title">Engineer and strategist.</h2>
+        </div>
+        <div class="section__body">
+          <p class="about__big" style="max-width:820px;margin:0">I'm a penultimate-year Data Science student at Universiti Malaya. Most AI projects fail on the business side, not the model, so I work both sides: I size the market and read the regulation first, then build agents with the guardrails that let them survive a compliance review.</p>
+
+          <div class="tracks">
+            <div class="track">
+              <h3>Engineer <span class="mono">builds that hold up</span></h3>
+              <ul>
+                <li>Built <b>Loop Engineering</b>, Etiqa's six-stage agentic pipeline, and presented it to the CEO and CTO</li>
+                <li>Ship agents with <b>golden-task suites, red-team cases</b> and human approval gates in CI</li>
+                <li>A <b>national title</b> and five runner-up finishes in build competitions, two of them international</li>
+              </ul>
+            </div>
+            <div class="track">
+              <h3>Strategist <span class="mono">the case behind the build</span></h3>
+              <ul>
+                <li><b>Champion</b>, McKinsey Youth Leadership Academy mid-point pitch</li>
+                <li><b>Top 5</b> at Case4Impact (Bain), <b>top 10</b> at IGNITE x Hult Prize</li>
+                <li>Equity research and VC investment theses: <b>FLY Investment League champion</b></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section" id="record" aria-labelledby="record-title">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="section__label mono">Achievements</p>
+          <h2 class="section__title" id="record-title">Competition record.</h2>
+        </div>
+        <div class="section__body record-split">
+          <div class="reclist">
+            <h3>Builds</h3>
+            <ol>
+              <li><p class="reclist__top"><b>Intl. Track</b><span class="mono">Oct 2026</span></p><p class="reclist__c">WeBank Shenzhen Intl. FinTech Competition · WeWise insurance agent</p></li>
+              <li><p class="reclist__top"><b>National Champion</b><span class="mono">Oct 2026</span></p><p class="reclist__c">NextGen ESG Sprint 2026 · EVE e-waste to value platform</p></li>
+              <li><p class="reclist__top"><b>Intl. 1st Runner-up</b><span class="mono">Sep 2026</span></p><p class="reclist__c">Tsinghua Global AI+Materials Innovation Competition · GreenGru</p></li>
+              <li><p class="reclist__top"><b>National 1st Runner-up</b><span class="mono">Aug 2026</span></p><p class="reclist__c">Devin x Claw Collective x Qwen AI Agent Hackathon · F&B procurement agents</p></li>
+              <li><p class="reclist__top"><b>National 3rd Runner-up</b><span class="mono">May 2026</span></p><p class="reclist__c">UMHackathon 2026 · Zync rare-earth engineering intelligence</p></li>
+              <li><p class="reclist__top"><b>Shipped on testnet</b><span class="mono">May 2026</span></p><p class="reclist__c">Monad Blitz Kuala Lumpur · Memetaverse on-chain cultural archive</p></li>
+              <li><p class="reclist__top"><b>Finalist, top 10%</b><span class="mono">Apr 2026</span></p><p class="reclist__c">TNG Digital FINHACK 2026 · multilayer fraud-prevention engine</p></li>
+              <li><p class="reclist__top"><b>Intl. 1st Runner-up</b><span class="mono">Jan 2026</span></p><p class="reclist__c">5th China Mobile Hong Kong Wutong Cup · Bauhinia Link</p></li>
+              <li><p class="reclist__top"><b>1st Runner-up</b><span class="mono">Nov 2025</span></p><p class="reclist__c">CodeFest 2025, PEKOM UM · JAKIM halal certification agent</p></li>
+              <li><p class="reclist__top"><b>Showcased</b><span class="mono">Nov 2025</span></p><p class="reclist__c">vLLM Malaysia Day 2025 · JAKIM halal agent on JamAI Base</p></li>
+            </ol>
+          </div>
+          <div class="reclist">
+            <h3>Strategy cases</h3>
+            <ol>
+              <li><p class="reclist__top"><b>Top 5</b><span class="mono">Nov 2026</span></p><p class="reclist__c">Case4Impact 2026, The Malaysian SOCIAL Project at Bain & Company</p></li>
+              <li><p class="reclist__top"><b>Champion</b><span class="mono">2026</span></p><p class="reclist__c">McKinsey Youth Leadership Academy, mid-point pitch</p></li>
+              <li><p class="reclist__top"><b>Top 10</b><span class="mono">Aug 2026</span></p><p class="reclist__c">IGNITE x Hult Prize 2026, iCUBE International</p></li>
+              <li><p class="reclist__top"><b>1st Runner-up</b><span class="mono">May 2026</span></p><p class="reclist__c">UMFA CFA Research Challenge 2026</p></li>
+              <li><p class="reclist__top"><b>National Champion</b><span class="mono">Oct 2025</span></p><p class="reclist__c">Gobi Partners x FLY Investment League 2025</p></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Projects -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="section__label mono">Projects · AI work</p>
+          <h2 class="section__title">Selected builds.</h2>
+        </div>
+
+        <div class="projects">
+          <article class="project">
+            <div class="project__text">
+              <p class="project__meta mono"><span>Oct 2026</span><span>WeBank Shenzhen Intl. FinTech Competition</span></p>
+              <h3>WeWise: a customer-side AI insurance agent</h3>
+              <p>Reads policies, compares products and prepares claims for the customer, with answers that cite the exact clause. The agent can't act beyond what the user asked for.</p>
+              <ul class="tags"><li>RAG</li><li>OCR</li><li>GitHub Actions</li><li>Ethereum Sepolia</li></ul>
+            </div>
+            <div class="receipt" aria-label="Checks this project passes">
+              <p class="receipt__head"><span>wewise / verification</span><span>CI ✓</span></p>
+              <ol>
+                <li>34 of 34 tools pass ownership checks</li>
+                <li>no tool can move money</li>
+                <li>167 golden tasks and 180 attack cases on every push</li>
+                <li>cites clause and page, or says "not sure"</li>
+              </ol>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__text">
+              <p class="project__meta mono"><span>May – Sep 2026</span><span class="won">Intl. 1st Runner-up</span><span>Tsinghua University</span></p>
+              <h3>GreenGru: a carbon passport for steel SMEs</h3>
+              <p>Helps Chinese steel SMEs prepare for the EU's CBAM and green financing, from invoice intake to an advisory report. Built with a cross-faculty team.</p>
+              <ul class="tags"><li>FastAPI</li><li>React</li><li>Supabase</li><li>PaddleOCR</li></ul>
+              <a class="project__link" href="https://github.com/pennythewise/GreenGru" target="_blank" rel="noopener">View on GitHub ↗</a>
+            </div>
+            <div class="receipt" aria-label="How the pipeline works">
+              <figure class="project__photo"><img src="assets/tsinghua-team.jpg" alt="Kan Penny's team holding the Universiti Malaya flag at the Tsinghua University competition final" loading="lazy"></figure>
+              <p class="receipt__head"><span>greengru / pipeline</span><span>6 stages</span></p>
+              <ol>
+                <li class="step">intake → classify → calculate</li>
+                <li class="step">score → documents → advisory</li>
+                <li>deterministic carbon calculation engine</li>
+                <li>OCR invoice intake and a 4-agent copilot</li>
+              </ol>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__text">
+              <p class="project__meta mono"><span>Aug 2026</span><span class="won">National 1st Runner-up</span><span>Devin x Claw x Qwen</span></p>
+              <h3>F&B procurement agents for Malaysian SMEs</h3>
+              <p>A Telegram agent that forecasts weekly ingredient needs and screens suppliers by risk, to cut food waste and stockouts for small restaurants.</p>
+              <ul class="tags"><li>Python</li><li>Qwen</li><li>Telegram</li></ul>
+              <a class="project__link" href="https://github.com/pennythewise/procurement-system" target="_blank" rel="noopener">View on GitHub ↗</a>
+            </div>
+            <div class="receipt" aria-label="Checks this project passes">
+              <figure class="project__photo"><img src="assets/devin-claw-qwen.jpg" alt="Kan Penny's team receiving the second-place prize at the Devin x Claw Collective x Qwen hackathon" loading="lazy"></figure>
+              <p class="receipt__head"><span>procurement / guardrails</span><span>human in loop</span></p>
+              <ol>
+                <li>suppliers screened by risk before ordering</li>
+                <li>negotiation follows a fixed counter-offer policy</li>
+                <li>target and walk-away prices set by the owner</li>
+                <li>no purchase order without explicit confirmation</li>
+              </ol>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__text">
+              <p class="project__meta mono"><span>Ongoing</span><span>Personal data project</span></p>
+              <h3>RWA Flow: on-chain analytics for tokenised assets</h3>
+              <p>A dashboard comparing tokenised real-world assets with stablecoins on Ethereum, with an executive summary and three recommendations.</p>
+              <ul class="tags"><li>Python</li><li>BigQuery</li><li>DuckDB</li><li>ETL</li></ul>
+            </div>
+            <div class="receipt" aria-label="Data and findings">
+              <p class="receipt__head"><span>rwa-flow / etl</span><span>free tier</span></p>
+              <ol>
+                <li>43.5K transfers across USDC, BUIDL, OUSG, USDY</li>
+                <li>297 GB of BigQuery crypto_ethereum scanned</li>
+                <li>top-10 holders own 85–97% of each RWA token</li>
+              </ol>
+            </div>
+          </article>
+        </div>
+        <p class="mono" style="margin-top:24px;color:var(--muted)">More code on <a href="https://github.com/pennythewise" target="_blank" rel="noopener">github.com/pennythewise ↗</a></p>
+      </div>
+    </section>
+
+    <!-- Strategy -->
+    <section class="section" id="strategy" aria-labelledby="strategy-title">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="section__label mono">Strategy work</p>
+          <h2 class="section__title" id="strategy-title">Cases & theses.</h2>
+        </div>
+
+        <div class="cases">
+          <article class="case">
+            <figure class="case__photo"><img src="assets/case4impact-bain.jpg" alt="Kan Penny's team at the Bain & Company office" loading="lazy"></figure>
+            <div class="case__body">
+              <p class="case__meta mono"><span class="won">Top 5</span> · Nov 2026</p>
+              <h3>Case4Impact 2026</h3>
+              <p>Social-impact case competition by The Malaysian SOCIAL Project, with the final at Bain & Company.</p>
+            </div>
+          </article>
+
+          <article class="case">
+            <figure class="case__photo"><img src="assets/mckinsey-yla.jpg" alt="Team INDERA holding the Youth Leadership Academy winner board at McKinsey & Company" loading="lazy"></figure>
+            <div class="case__body">
+              <p class="case__meta mono"><span class="won">Champion</span> · 2026</p>
+              <h3>INDERA, McKinsey Youth Leadership Academy</h3>
+              <p>Used McKinsey problem-solving frameworks to take a social enterprise for the visually impaired community from diagnosis to pilot. Won RM1,500 in seed funding.</p>
+            </div>
+          </article>
+
+          <article class="case">
+            <p class="case__result" aria-hidden="true">Top 10<small>IGNITE x Hult Prize</small></p>
+            <div class="case__body">
+              <p class="case__meta mono"><span class="won">Top 10</span> · Aug 2026</p>
+              <h3>IGNITE x Hult Prize 2026</h3>
+              <p>Social entrepreneurship venture pitch, organised by iCUBE International.</p>
+            </div>
+          </article>
+
+          <article class="case">
+            <figure class="case__photo"><img src="assets/umfa.jpg" alt="Kan Penny's team holding the first runner-up cheque at the UMFA Research Challenge" loading="lazy"></figure>
+            <div class="case__body">
+              <p class="case__meta mono"><span class="won">1st Runner-up</span> · May 2026</p>
+              <h3>Tenaga Nasional equity thesis</h3>
+              <p>UMFA CFA Research Challenge: mapped AI data-centre power demand against grid capacity to value a national utility.</p>
+            </div>
+          </article>
+
+          <article class="case">
+            <figure class="case__photo"><img src="assets/fly-investment-league.jpg" alt="FLY Investment League 2025 first-prize winners holding certificates and trophies" loading="lazy"></figure>
+            <div class="case__body">
+              <p class="case__meta mono"><span class="won">National Champion</span> · Oct 2025</p>
+              <h3>AgriSense VC investment thesis</h3>
+              <p>Gobi Partners x FLY: a Series A thesis for an ML soil-sensor startup, with market data across the US, ASEAN and APAC.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Technical skills -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="section__label mono">Skills</p>
+          <h2 class="section__title">What I work with.</h2>
+        </div>
+        <div class="section__body skills">
+          <div class="skill"><h3>Programming</h3>
+            <ul class="tags"><li>Python</li><li>TypeScript</li><li>SQL</li><li>Java</li><li>Solidity</li></ul></div>
+          <div class="skill"><h3>AI engineering</h3>
+            <ul class="tags"><li>LLM agents</li><li>RAG & GraphRAG</li><li>MCP & tool calling</li><li>Guardrails & evals</li></ul></div>
+          <div class="skill"><h3>Data & big data</h3>
+            <ul class="tags"><li>Pandas</li><li>Scikit-learn</li><li>Spark / PySpark</li><li>Hive</li><li>BigQuery</li><li>Power BI</li></ul></div>
+          <div class="skill"><h3>Tools</h3>
+            <ul class="tags"><li>FastAPI</li><li>React</li><li>Supabase</li><li>LangChain</li><li>GitHub Actions</li><li>pytest</li></ul></div>
+          <div class="skill"><h3>Strategy & finance</h3>
+            <ul class="tags"><li>Market sizing</li><li>Go-to-market</li><li>Equity research</li><li>VC theses</li><li>Regulation: BNM, PDPA, CBAM</li></ul></div>
+          <div class="skill"><h3>Languages</h3>
+            <ul class="tags"><li>English</li><li>Malay</li><li>Mandarin</li><li>Cantonese</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience" aria-labelledby="exp-title">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="section__label mono">Experience</p>
+          <h2 class="section__title" id="exp-title">Where I've worked.</h2>
+        </div>
+        <ol class="timeline section__body">
+          <li class="role">
+            <p class="role__when mono">Aug 2026 – Oct 2026</p>
+            <div>
+              <h3>IT Intern <span>· Etiqa Insurance & Takaful (Maybank Group)</span></h3>
+              <ul>
+                <li>Built Loop Engineering, a six-stage agentic pipeline that turns raw requirements into Jira-ready tickets and shipped code, with checkpointing and human approval gates.</li>
+                <li>Piloted it with the procurement team on live tickets and presented it to Etiqa's CEO and CTO.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="role">
+            <p class="role__when mono">Jul 2024 – present</p>
+            <div>
+              <h3>Content Creator & Brand Partner <span>· @pennythewiserr</span></h3>
+              <ul>
+                <li>Campaigns with Apple, Microsoft, Maybank and Samsung; 4M+ engagements, tuned with A/B-tested hooks and retention curves.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="role">
+            <p class="role__when mono">Apr 2025 – Apr 2026</p>
+            <div>
+              <h3>Head of Marketing & Publicity <span>· UM Data Analytics Club</span></h3>
+              <ul>
+                <li>353 datathon sign-ups against a target of 100; led a 9-person team reaching 160+ participants from 11 nationalities.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. Education -->
+    <section class="section" id="education">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="section__label mono">Education</p>
+          <h2 class="section__title">Where I study.</h2>
+        </div>
+        <div class="section__body edu">
+          <div>
+            <h3>Universiti Malaya</h3>
+            <p class="edu__sub">Bachelor of Computer Science (Data Science) · Oct 2024 – Feb 2028 · Kuala Lumpur</p>
+            <p class="edu__rel">Relevant: Machine Learning <b>A+</b>, Natural Language Processing <b>A+</b>, Data Analytics <b>A+</b></p>
+          </div>
+          <div class="edu__side">
+            <dl>
+              <div><dt class="mono">CGPA</dt><dd>3.92 · Dean's List, 4 semesters</dd></div>
+              <div><dt class="mono">Scholarships</dt><dd>GXBank Impian Gigih Biasiswa · POSCO Asia Fellowship</dd></div>
+              <div><dt class="mono">Programmes</dt><dd>McKinsey Youth Leadership Academy · Axiata Young Talent Programme</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="section__label mono">Contact</p>
+          <h2 class="section__title">Let's talk.</h2>
+        </div>
+        <a class="contact__mail" href="mailto:kanpenny9@gmail.com">kanpenny9@gmail.com</a>
+        <p class="contact__note">I'm looking for a 2027 internship where AI engineering meets strategy, from June 2027. Email is the fastest way to reach me.</p>
+        <dl class="contact__list">
+          <div><dt class="mono">Email</dt><dd><a href="mailto:kanpenny9@gmail.com">kanpenny9@gmail.com</a></dd></div>
+          <div><dt class="mono">LinkedIn</dt><dd><a href="https://www.linkedin.com/in/kan-penny-a5a057275" target="_blank" rel="noopener">Kan Penny ↗</a></dd></div>
+          <div><dt class="mono">GitHub</dt><dd><a href="https://github.com/pennythewise" target="_blank" rel="noopener">pennythewise ↗</a></dd></div>
+          <div><dt class="mono">Based in</dt><dd>Kuala Lumpur, Malaysia</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap mono">
+      <span>© 2026 Kan Penny</span>
+      <span>Hand-written in HTML & CSS · hosted on GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
